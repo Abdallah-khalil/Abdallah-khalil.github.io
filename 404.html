@@ -1,35 +1,374 @@
 <!doctype html>
-<html lang="en" dir="ltr">
+<html lang="en">
   <head>
     <meta charset="utf-8" />
     <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'wasm-unsafe-eval'; style-src 'self'; img-src 'self' data: blob:; font-src 'self' data:; connect-src 'self' blob: data: https://api.web3forms.com; media-src 'self' blob:; worker-src 'self' blob:; manifest-src 'self'; frame-src 'none'; object-src 'none'; base-uri 'self'; form-action 'self'" />
-    <!--
-      Title, description, theme colour, favicon and social preview are generated at build time
-      from content/site.json (copy.siteTitle, copy.siteDescription) and apps/web/src/site.config.ts
-      (SITE.meta, SITE.theme) by src/site-build.ts. Edit those, not this file.
-    -->
-    <title>Abdallah Khalil, Qaa El-Hamour</title>
-    <meta name="description" content="AI Solutions Architect and Senior Full Stack Engineer. Registered resident of Qaa El-Hamour, where the architecture is hexagonal and the rent is low." />
-    <meta name="theme-color" content="#0a1e3f" />
-    <link rel="icon" href="/favicon.ico" />
-    <meta property="og:type" content="website" />
-    <meta property="og:site_name" content="Qaa El-Hamour" />
-    <meta property="og:title" content="Abdallah Khalil, Qaa El-Hamour" />
-    <meta property="og:description" content="AI Solutions Architect and Senior Full Stack Engineer. Registered resident of Qaa El-Hamour, where the architecture is hexagonal and the rent is low." />
-    <meta property="og:locale" content="en" />
-    <meta name="twitter:card" content="summary" />
-    <meta property="og:url" content="https://abdallah-khalil.github.io/" />
-    <base href="/" />
-
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <script type="module" crossorigin src="/assets/main-DFbP46ty.js"></script>
-    <link rel="modulepreload" crossorigin href="/assets/_virtual_site-theme-_9-tl68E.js">
-    <link rel="modulepreload" crossorigin href="/assets/vendor-react-B15J-1gC.js">
-    <link rel="modulepreload" crossorigin href="/assets/ui-strings-B33bFg55.js">
-    <link rel="stylesheet" crossorigin href="/assets/_virtual_site-theme-Cq0dUZdD.css">
-    <link rel="stylesheet" crossorigin href="/assets/main-C3uNoNqZ.css">
+    <!-- Title, description, social preview and JSON-LD come from src/render.ts at build time. -->
+    <title>Abdallah Khalil · AI Solutions Architect &amp; Senior Full Stack Engineer</title>
+    <meta name="description" content="AI Solutions Architect with 12+ years building scalable SaaS platforms and production AI systems. Consulting on multi-agent systems, MCP, and NestJS/Angular/Nx architecture." />
+    <meta name="author" content="Abdallah Khalil" />
+    <meta name="theme-color" content="#0f1412" />
+    <meta name="color-scheme" content="light dark" />
+    <link rel="canonical" href="https://abdallah-khalil.github.io/" />
+    <meta property="og:type" content="profile" />
+    <meta property="og:site_name" content="Abdallah Khalil" />
+    <meta property="og:title" content="Abdallah Khalil · AI Solutions Architect &amp; Senior Full Stack Engineer" />
+    <meta property="og:description" content="AI Solutions Architect with 12+ years building scalable SaaS platforms and production AI systems. Consulting on multi-agent systems, MCP, and NestJS/Angular/Nx architecture." />
+    <meta property="og:url" content="https://abdallah-khalil.github.io/" />
+    <meta property="og:image" content="https://abdallah-khalil.github.io/og-image.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="Abdallah Khalil, AI Solutions Architect · Senior Full Stack Engineer" />
+    <meta property="og:locale" content="en_US" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Abdallah Khalil · AI Solutions Architect &amp; Senior Full Stack Engineer" />
+    <meta name="twitter:description" content="AI Solutions Architect with 12+ years building scalable SaaS platforms and production AI systems. Consulting on multi-agent systems, MCP, and NestJS/Angular/Nx architecture." />
+    <meta name="twitter:image" content="https://abdallah-khalil.github.io/og-image.png" />
+    <script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"Abdallah Khalil","url":"https://abdallah-khalil.github.io/","image":"https://abdallah-khalil.github.io/og-image.png","jobTitle":"AI Solutions Architect","description":"AI Solutions Architect with 12+ years building scalable SaaS platforms and production AI systems. Consulting on multi-agent systems, MCP, and NestJS/Angular/Nx architecture.","email":"mailto:abdallah.khalil.nada@gmail.com","address":{"@type":"PostalAddress","addressLocality":"Giza","addressCountry":"EG"},"worksFor":{"@type":"Organization","name":"Miramar Staffing"},"knowsAbout":["LangChain","LangGraph","Model Context Protocol (MCP)","RAG pipelines","multi-agent orchestration","provider-agnostic LLM harnesses","Hexagonal architecture","Clean Architecture","Domain-Driven Design (DDD)","multi-tenancy","event-driven architecture","NestJS 11","Node.js","TypeScript","Prisma","ZenStack","Bull/Redis queues","PostgreSQL","MongoDB","Neo4j","Redis","sqlite-vec","Angular 21","signals"],"sameAs":["https://github.com/Abdallah-khalil","https://www.linkedin.com/in/abdallah-khalil-nada"]}</script>
+    <script type="application/ld+json">{"@context":"https://schema.org","@type":"ProfessionalService","name":"Abdallah Khalil, consulting","url":"https://abdallah-khalil.github.io/","image":"https://abdallah-khalil.github.io/og-image.png","founder":{"@type":"Person","name":"Abdallah Khalil"},"areaServed":"Worldwide","serviceType":["AI agent & MCP architecture","SaaS platform architecture","Technical leadership & team building","Arabic-first bilingual product delivery"]}</script>
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <script type="module" crossorigin src="/assets/index-CHVYYwsQ.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-DZgrx7Zr.css">
   </head>
   <body>
-    <div id="root"></div>
+    
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header" data-header>
+    <div class="container header-inner">
+      <a class="brand" href="#top" aria-label="Abdallah Khalil, back to top">
+        <span class="brand-mark" aria-hidden="true">AK</span>
+        <span class="brand-name">Abdallah Khalil</span>
+      </a>
+      <nav class="site-nav" aria-label="Primary">
+        <ul role="list" id="nav-list" data-nav>
+          <li><a href="#services">Services</a></li>
+          <li><a href="#work">Work</a></li>
+          <li><a href="#experience">Experience</a></li>
+          <li><a href="#about">About</a></li>
+        </ul>
+      </nav>
+      <div class="header-actions">
+        <a class="btn btn-primary" href="mailto:abdallah.khalil.nada@gmail.com?subject=Consultation%20call" data-cta="header">Book a call<svg class="icon" viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="M4.5 11.5l7-7M6 4.5h5.5V10" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+        <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-list" data-nav-toggle>
+          <span class="visually-hidden">Menu</span>
+          <span class="nav-toggle-bars" aria-hidden="true"></span>
+        </button>
+      </div>
+    </div>
+  </header>
+  <main id="main" tabindex="-1">
+    <span id="top" class="anchor-top"></span>
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="container">
+        <p class="availability"><span class="pulse" aria-hidden="true"></span>Taking on new consulting work</p>
+        <p class="eyebrow">AI Solutions Architect · Senior Full Stack Engineer</p>
+        <h1 id="hero-title">I architect AI-native platforms that <em>hold up in production.</em></h1>
+        <p class="hero-lead">For 12+ years I have designed scalable SaaS platforms and led engineering teams. Today I help companies ship multi-agent AI systems, Model Context Protocol (MCP) servers and well-structured TypeScript platforms, the same work behind Pro-Estate and Ptah.</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="mailto:abdallah.khalil.nada@gmail.com?subject=Consultation%20call" data-cta="hero">Book a consultation<svg class="icon" viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="M4.5 11.5l7-7M6 4.5h5.5V10" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+          <a class="btn btn-ghost" href="#work">See selected work</a>
+        </div>
+        <p class="hero-meta">Abdallah Khalil · Giza, Egypt · Remote worldwide</p>
+        <dl class="proof">
+          <div class="proof-item"><dt>years building software</dt><dd>12+</dd></div>
+          <div class="proof-item"><dt>production AI platforms shipped</dt><dd>2</dd></div>
+          <div class="proof-item"><dt>lines in the Pro-Estate monorepo</dt><dd>~400K</dd></div>
+          <div class="proof-item"><dt>tools in Ptah’s built-in MCP server</dt><dd>~40</dd></div>
+        </dl>
+      </div>
+    </section>
+    <section class="section" id="services" aria-labelledby="services-title">
+      <div class="container">
+        
+      <header class="section-head">
+        <h2 id="services-title">How I can help</h2>
+        <p class="section-lead">Senior, hands-on help where architecture decisions are expensive to get wrong.</p>
+      </header>
+        <ol class="service-grid" role="list">
+          <li class="service-card">
+            <h3>AI agent &amp; MCP architecture</h3>
+            <p>Design and ship multi-agent systems, Model Context Protocol servers and provider-agnostic LLM harnesses that actually work in production.</p>
+            <ul class="tags" role="list"><li>LangChain</li><li>LangGraph</li><li>MCP</li><li>RAG</li><li>multi-agent orchestration</li></ul>
+          </li>
+          <li class="service-card">
+            <h3>SaaS platform architecture</h3>
+            <p>End-to-end architecture on Nx, NestJS and Angular: multi-tenant backends, policy-based access control, SSR frontends and enforced module boundaries.</p>
+            <ul class="tags" role="list"><li>Nx</li><li>NestJS</li><li>Angular</li><li>multi-tenancy</li><li>DDD</li></ul>
+          </li>
+          <li class="service-card">
+            <h3>Technical leadership &amp; team building</h3>
+            <p>Lead engineering teams, set architecture standards, run code reviews and mentor senior engineers so the team ships reliably.</p>
+            <ul class="tags" role="list"><li>Team mentoring</li><li>SDLC</li><li>CI/CD</li><li>Architecture standards</li></ul>
+          </li>
+          <li class="service-card">
+            <h3>Arabic-first bilingual product delivery</h3>
+            <p>Ship RTL/LTR products with real bilingual content modelling, from CMS schema to UI copy, without letting one language drift behind the other.</p>
+            <ul class="tags" role="list"><li>i18n</li><li>RTL/LTR</li><li>CMS</li><li>Angular</li><li>NestJS</li></ul>
+          </li>
+        </ol>
+        <div class="engagements">
+          <div class="engagements-intro">
+            <h3>Ways to work together</h3>
+            <p>Start small or go deep. Every engagement begins with a short call to see whether I am the right fit.</p>
+          </div>
+          <ul class="engagement-list" role="list">
+            <li class="engagement">
+              <h4>Architecture review</h4>
+              <p>A focused review of your AI or SaaS architecture, with a written report of risks and a prioritised plan.</p>
+              <p class="best-for"><span>Best for</span> Teams about to scale, or about to commit to an AI approach.</p>
+            </li>
+            <li class="engagement">
+              <h4>Hands-on build</h4>
+              <p>I design and build the hard part with your team: an agent system, an MCP server, or a platform foundation.</p>
+              <p class="best-for"><span>Best for</span> A defined project that needs senior engineering now.</p>
+            </li>
+            <li class="engagement">
+              <h4>Fractional technical lead</h4>
+              <p>Ongoing architecture leadership, code review and mentoring, a few days a month.</p>
+              <p class="best-for"><span>Best for</span> Founders and teams without a senior architect in-house.</p>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+    <section class="section section-alt" id="work" aria-labelledby="work-title">
+      <div class="container">
+        
+      <header class="section-head">
+        <h2 id="work-title">Selected work</h2>
+        <p class="section-lead">Products I founded or created, and architected end to end.</p>
+      </header>
+        <div class="projects">
+        <article class="project" aria-labelledby="project-pro-estate">
+          <div class="project-aside">
+            <p class="project-role">Founder &amp; Lead Architect</p>
+            <ul class="project-links" role="list">
+              <li><a href="https://pro-estate.net" target="_blank" rel="noopener noreferrer">Visit the site<span class="visually-hidden"> for Pro-Estate</span><span class="link-host">pro-estate.net</span><svg class="icon" viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="M4.5 11.5l7-7M6 4.5h5.5V10" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a></li>
+            </ul>
+          </div>
+          <div class="project-body">
+            <h3 id="project-pro-estate">Pro-Estate</h3>
+            <p class="project-summary">AI operating system for real estate: a multi-agent B2B SaaS platform that runs property operations, CRM and marketing in Arabic-first bilingual mode.</p>
+            <p>Founder &amp; Lead Architect of a ~400K-LOC, 146-project Nx monorepo: NestJS 11 backend with four Angular 21 SSR frontends, a 75-model PostgreSQL schema with ZenStack policy-based access control, Redis/Bull queues, MinIO storage and Socket.IO real-time inbox.</p>
+            <ul class="highlights" role="list">
+              <li>Hierarchical multi-agent AI platform on LangGraph + deepagents: an orchestrator delegates to 12 specialised subagents across 23 tool suites.</li>
+              <li>Graph long-term memory (Neo4j/Memgraph), RAG with embeddings and RRF reranking, human-in-the-loop interrupts and SSE streaming.</li>
+              <li>Meta/Instagram Graph API, WhatsApp Business and Meta Ads integrations with resilient clients (circuit breaker, retry/backoff, rate limiting).</li>
+              <li>AI visual website builder and Arabic-first bilingual RTL/LTR experience.</li>
+            </ul>
+            <ul class="tags" role="list"><li>NestJS 11</li><li>Angular 21</li><li>Nx</li><li>LangGraph</li><li>deepagents</li><li>PostgreSQL</li><li>ZenStack</li><li>Neo4j</li><li>Redis</li><li>MinIO</li><li>Socket.IO</li></ul>
+          </div>
+        </article>
+        <article class="project" aria-labelledby="project-ptah">
+          <div class="project-aside">
+            <p class="project-role">Creator &amp; Lead Architect</p>
+            <ul class="project-links" role="list">
+              <li><a href="https://ptah.live" target="_blank" rel="noopener noreferrer">Visit the site<span class="visually-hidden"> for Ptah</span><span class="link-host">ptah.live</span><svg class="icon" viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="M4.5 11.5l7-7M6 4.5h5.5V10" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a></li>
+            </ul>
+          </div>
+          <div class="project-body">
+            <h3 id="project-ptah">Ptah</h3>
+            <p class="project-summary">Provider-agnostic AI coding orchestration platform: one AI-orchestration core shipping as a VS Code extension, Electron desktop app and headless CLI.</p>
+            <p>Creator &amp; Lead Architect of a 68-project Nx monorepo built with hexagonal ports-and-adapters design, unifying Claude, GitHub Copilot, OpenAI Codex, Cursor and local Ollama models.</p>
+            <ul class="highlights" role="list">
+              <li>Provider-agnostic harness with 5 provider families and 6 CLI adapters plus multi-strategy authentication.</li>
+              <li>Built-in MCP server (~40 tools, 14 namespaces): AST parsing, LSP navigation, dependency graphs, symbol indexing, sqlite-vec vector memory and CDP browser automation.</li>
+              <li>Parallel multi-agent orchestration (up to 9 concurrent agents), trajectory-based skill synthesis and SQLite cron scheduler.</li>
+              <li>Telegram/Discord/Slack bridges and a NestJS + Prisma licensing backend (Paddle, WorkOS).</li>
+            </ul>
+            <ul class="tags" role="list"><li>NestJS</li><li>Prisma</li><li>TypeScript</li><li>Nx</li><li>Electron</li><li>VS Code Extension API</li><li>MCP</li><li>SQLite</li><li>Docker</li></ul>
+          </div>
+        </article>
+        <article class="project" aria-labelledby="project-anubis-mcp">
+          <div class="project-aside">
+            <p class="project-role">Creator &amp; Lead Architect</p>
+            <ul class="project-links" role="list">
+              <li><a href="https://github.com/Hive-Academy/Anubis-MCP" target="_blank" rel="noopener noreferrer">Source on GitHub<span class="visually-hidden"> for Anubis MCP</span><span class="link-host">github.com</span><svg class="icon" viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="M4.5 11.5l7-7M6 4.5h5.5V10" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a></li>
+            </ul>
+          </div>
+          <div class="project-body">
+            <h3 id="project-anubis-mcp">Anubis MCP</h3>
+            <p class="project-summary">Open-source MCP-compliant guidance system that steers AI agents (Cursor, Claude) to follow enforced architectural patterns.</p>
+            <p>Creator &amp; Lead Architect of a NestJS + Prisma backend with a structured anti-hallucination workflow that verifies agent output against codebase facts.</p>
+            <ul class="highlights" role="list">
+              <li>MCP-compliant guidance layer for AI agents working in existing codebases.</li>
+              <li>Enforces architectural patterns and verifies generated output against project facts.</li>
+              <li>Anti-hallucination workflow built with NestJS and Prisma.</li>
+            </ul>
+            <ul class="tags" role="list"><li>NestJS</li><li>Prisma</li><li>TypeScript</li><li>MCP</li></ul>
+          </div>
+        </article>
+        </div>
+      </div>
+    </section>
+    <section class="section section-tight" aria-labelledby="process-title">
+      <div class="container">
+        <h2 class="process-title" id="process-title">How an engagement runs</h2>
+        <ol class="process" role="list">
+          <li>
+            <span class="process-step" aria-hidden="true">1</span>
+            <h3>Intro call</h3>
+            <p>30 minutes on your goals, constraints and timeline.</p>
+          </li>
+          <li>
+            <span class="process-step" aria-hidden="true">2</span>
+            <h3>Proposal</h3>
+            <p>A clear scope, approach and plan, in writing.</p>
+          </li>
+          <li>
+            <span class="process-step" aria-hidden="true">3</span>
+            <h3>Delivery</h3>
+            <p>Regular check-ins, working software and honest trade-offs.</p>
+          </li>
+          <li>
+            <span class="process-step" aria-hidden="true">4</span>
+            <h3>Handover</h3>
+            <p>Documentation and knowledge transfer so your team owns it.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+    <section class="section" id="experience" aria-labelledby="experience-title">
+      <div class="container">
+        
+      <header class="section-head">
+        <h2 id="experience-title">Experience</h2>
+        <p class="section-lead">Founder, lead engineer and long-time remote consultant.</p>
+      </header>
+        <ol class="timeline" role="list">
+          <li class="role">
+            <div class="role-when">
+              <p class="role-period">Jan 2020 – Present</p>
+              <p class="role-location">Giza, Egypt</p>
+            </div>
+            <div class="role-body">
+              <h3>Co-Founder <span class="role-at">· Miramar Staffing</span></h3>
+              <p>Co-founded the company and lead its technical direction, building the engineering team behind its AI-native SaaS platforms.</p>
+              <ul class="highlights" role="list">
+                <li>Architect production SaaS end to end with NestJS 11, Angular 21, Nx and LangGraph.</li>
+                <li>Set engineering principles around reliability, type safety, enforced module boundaries and rigorous automated testing.</li>
+                <li>Build and mentor the engineering team behind its AI-native SaaS platforms.</li>
+              </ul>
+              <ul class="tags tags-quiet" role="list"><li>NestJS 11</li><li>Angular 21</li><li>Nx</li><li>LangGraph</li><li>PostgreSQL</li><li>TypeScript</li></ul>
+            </div>
+          </li>
+          <li class="role">
+            <div class="role-when">
+              <p class="role-period">Jan 2019 – Oct 2024</p>
+              <p class="role-location">Remote</p>
+            </div>
+            <div class="role-body">
+              <h3>Lead Software Development Engineer <span class="role-at">· <a href="https://getprio.com" target="_blank" rel="noopener noreferrer">Prio</a></span></h3>
+              <p>Directed the SDLC for key enterprise products, owning architecture and deployment.</p>
+              <ul class="highlights" role="list">
+                <li>Architected the company&#39;s SaaS platform and onboarded the Egyptian engineering team.</li>
+                <li>Drove adoption of micro-frontends and strictly typed backends across products.</li>
+                <li>Mentored senior engineers and implemented CI/CD pipelines to shorten time to market.</li>
+              </ul>
+              <ul class="tags tags-quiet" role="list"><li>TypeScript</li><li>Node.js</li><li>Angular</li><li>micro-frontends</li><li>CI/CD</li></ul>
+            </div>
+          </li>
+          <li class="role">
+            <div class="role-when">
+              <p class="role-period">Aug 2016 – May 2022</p>
+              <p class="role-location">Remote</p>
+            </div>
+            <div class="role-body">
+              <h3>Senior Full Stack Developer <span class="role-at">· Freelance / self-employed</span></h3>
+              <p>Delivered high-performance web applications and modernised legacy systems for international startups.</p>
+              <ul class="highlights" role="list">
+                <li>Built complex Node.js, NestJS and .NET Core backends for international startups.</li>
+                <li>Delivered complex Angular/RxJS user interfaces and modernised legacy systems.</li>
+                <li>Clients included World of Systems &amp; Softwares (Saudi Arabia).</li>
+              </ul>
+              <ul class="tags tags-quiet" role="list"><li>Node.js</li><li>NestJS</li><li>.NET Core</li><li>Angular</li><li>RxJS</li></ul>
+            </div>
+          </li>
+          <li class="role">
+            <div class="role-when">
+              <p class="role-period">May 2015 – Dec 2015</p>
+              <p class="role-location">Egypt</p>
+            </div>
+            <div class="role-body">
+              <h3>Full Stack Web Developer <span class="role-at">· Khabeer Group</span></h3>
+              <p>Built data-intensive web applications and real-time tracking automation for enterprise systems.</p>
+              <ul class="highlights" role="list">
+                <li>Developed data-intensive web apps with AngularJS and ASP.NET Web API.</li>
+                <li>Built Windows services for real-time data tracking and monitoring automation.</li>
+              </ul>
+              <ul class="tags tags-quiet" role="list"><li>AngularJS</li><li>ASP.NET Web API</li><li>Windows services</li></ul>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </section>
+    <section class="section section-alt" id="about" aria-labelledby="about-title">
+      <div class="container about">
+        <div class="about-text">
+          
+      <header class="section-head">
+        <h2 id="about-title">About</h2>
+        
+      </header>
+          <p class="about-bio">Expert software architect and founder with 12+ years designing scalable SaaS platforms and intelligent AI systems. I specialise in agentic AI, context engineering and Model Context Protocol (MCP) implementations, and I have recently shipped two production AI-native platforms — Pro-Estate and Ptah — while leading engineering teams across the full stack.</p>
+          <ul class="contact-links" role="list">
+            <li><a href="https://github.com/Abdallah-khalil" target="_blank" rel="noopener noreferrer"><svg class="icon" viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path fill="currentColor" d="M8 0C3.58 0 0 3.58 0 8a8 8 0 0 0 5.47 7.59c.4.07.55-.17.55-.38v-1.33c-2.23.48-2.7-1.07-2.7-1.07-.36-.92-.89-1.17-.89-1.17-.73-.5.06-.49.06-.49.8.06 1.23.82 1.23.82.71 1.22 1.87.87 2.33.66.07-.52.28-.87.5-1.07-1.78-.2-3.65-.89-3.65-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82a7.6 7.6 0 0 1 4 0c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48v2.2c0 .21.15.46.55.38A8 8 0 0 0 16 8c0-4.42-3.58-8-8-8z"/></svg>GitHub</a></li>
+            <li><a href="https://www.linkedin.com/in/abdallah-khalil-nada" target="_blank" rel="noopener noreferrer"><svg class="icon" viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path fill="currentColor" d="M13.63 13.63h-2.37V9.92c0-.89-.02-2.03-1.24-2.03-1.24 0-1.43.97-1.43 1.97v3.77H6.22V6h2.28v1.04h.03c.32-.6 1.09-1.23 2.24-1.23 2.4 0 2.85 1.58 2.85 3.63v4.19zM3.56 4.96a1.37 1.37 0 1 1 0-2.75 1.37 1.37 0 0 1 0 2.75zM4.74 13.63H2.37V6h2.37v7.63zM14.81 0H1.18C.53 0 0 .52 0 1.15v13.7C0 15.48.53 16 1.18 16h13.63c.65 0 1.19-.52 1.19-1.15V1.15C16 .52 15.46 0 14.81 0z"/></svg>LinkedIn</a></li>
+            <li><a href="mailto:abdallah.khalil.nada@gmail.com"><svg class="icon" viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="M2 3.5h12v9H2z M2.5 4l5.5 4.5L13.5 4" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linejoin="round"/></svg>Email</a></li>
+          </ul>
+        </div>
+        <div class="stack" aria-labelledby="stack-title">
+          <h3 id="stack-title">Toolbox</h3>
+          <div class="skill-groups">
+            <div class="skill-group">
+              <h4>AI &amp; LLM Ops</h4>
+              <p>LangChain · LangGraph · Model Context Protocol (MCP) · RAG pipelines · multi-agent orchestration · provider-agnostic LLM harnesses</p>
+            </div>
+            <div class="skill-group">
+              <h4>Architecture</h4>
+              <p>Hexagonal architecture · Clean Architecture · Domain-Driven Design (DDD) · multi-tenancy · event-driven architecture</p>
+            </div>
+            <div class="skill-group">
+              <h4>Backend</h4>
+              <p>NestJS 11 · Node.js · TypeScript · Prisma · ZenStack · Bull/Redis queues</p>
+            </div>
+            <div class="skill-group">
+              <h4>Databases</h4>
+              <p>PostgreSQL · MongoDB · Neo4j · Redis · sqlite-vec</p>
+            </div>
+            <div class="skill-group">
+              <h4>Frontend</h4>
+              <p>Angular 21 · signals · SSR · Nx monorepos · RxJS · Electron · micro-frontends</p>
+            </div>
+            <div class="skill-group">
+              <h4>DevOps &amp; tooling</h4>
+              <p>Docker · Kubernetes · GitHub Actions · CI/CD · Nx</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="cta" id="contact" aria-labelledby="contact-title">
+      <div class="container cta-inner">
+        <h2 id="contact-title">Have a project in mind?</h2>
+        <p>Tell me what you are building. If I can help, we will find the right way to work together; if not, I will point you somewhere useful.</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="mailto:abdallah.khalil.nada@gmail.com?subject=Consultation%20call" data-cta="contact">Book a consultation<svg class="icon" viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="M4.5 11.5l7-7M6 4.5h5.5V10" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+        </div>
+        <p class="cta-note">Prefer email? Write to me directly. <a href="mailto:abdallah.khalil.nada@gmail.com">abdallah.khalil.nada@gmail.com</a></p>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© <span data-year>2026</span> Abdallah Khalil</p>
+      <ul class="footer-links" role="list">
+        <li><a href="https://github.com/Abdallah-khalil" target="_blank" rel="noopener noreferrer">GitHub</a></li>
+        <li><a href="https://www.linkedin.com/in/abdallah-khalil-nada" target="_blank" rel="noopener noreferrer">LinkedIn</a></li>
+        <li><a href="mailto:abdallah.khalil.nada@gmail.com">Email</a></li>
+      </ul>
+    </div>
+  </footer>
   </body>
 </html>

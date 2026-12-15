@@ -1,3 +1,4 @@
 User-agent: *
-# Prefix match: covers /moderation.html and a clean /moderation URL.
-Disallow: /moderation
+Allow: /
+
+Sitemap: https://abdallah-khalil.github.io/sitemap.xml
