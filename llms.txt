@@ -1,0 +1,90 @@
+# Abdallah Khalil (عبدالله خليل)
+
+> AI Solutions Architect, Giza, Egypt. I’m Abdallah Khalil. I make Ptah, a free open-source AI coding app, and 2hwa, an Arabic community for building with AI. Videos, projects and where to follow.
+
+Expert software architect and founder with 12+ years designing scalable SaaS platforms and intelligent AI systems. I specialise in agentic AI, context engineering and Model Context Protocol (MCP) implementations. I created Ptah, the free and open-source AI coding app, I am building Dar AI for real estate teams, and I have led engineering teams across the full stack.
+
+## Pages
+
+- [English](https://abdallah-khalil.github.io/)
+- [العربية](https://abdallah-khalil.github.io/ar/)
+
+## What I make
+
+- [Ptah (بتاح)](https://ptah.live/download): Free and open source. Your own AI dev team, on your own machine. Ptah is a desktop app that runs a team of AI agents on your code. Bring any model you like, and your code and keys stay with you.
+- [2hwa (قهوة)](https://abdallah-khalil.github.io/#2hwa): Opening soon. A free community for learning to build with AI. In Arabic, for beginners and builders alike. Courses, live sessions and workshops, all free, with no time limit.
+- [Dar AI (دار)](https://abdallah-khalil.github.io/#dar): In the works. A sales desk for real estate teams. With an AI assistant that speaks Arabic, on the company’s own server, so its data stays its own.
+
+## Newest videos
+
+- [الـ setup wizard… جرّبته على ملفاتي](https://www.youtube.com/watch?v=oETZuwTkXAs): 2026-12-22
+- [طلبت من Qwen يعملّي داشبورد](https://www.youtube.com/watch?v=m-u0O68a5Eg): 2026-12-22
+- [سيبت إيدي… وكلّمت الـ agents | Ptah](https://www.youtube.com/watch?v=KJMfpJYjCPA): 2026-12-21
+- [عايز متصفح جوه Ptah | Ptah](https://www.youtube.com/watch?v=OQHteuLRpCg): 2026-12-21
+- [درّبت المتدرّب المحلي… هل نفع؟ | Ptah](https://www.youtube.com/watch?v=fK8d7hRrIAQ): 2026-12-21
+- [في الجزء التاني من تجربة Ptah، إدّيت موديل محلي شغلانة تصميم حقيقية وشوفنا إيه اللي حصل: استدعاءات أ](https://www.youtube.com/watch?v=ThWg2xgdzoM): 2026-12-18
+
+## Open source
+
+- [Anubis-MCP](https://github.com/Hive-Academy/Anubis-MCP): Guides AI agents through a project’s own architecture rules, over MCP.
+- [PtahCode](https://github.com/Hive-Academy/PtahCode): Provider-agnostic AI orchestration for Electron Desktop, Cli and VS Code. Intelligent workspace analysis, Code Execution MCP server, and project-adaptive multi-agent workflows — all natively integrated into Electron Desktop, Cli and VS Code.
+- [roocode-generator](https://github.com/Hive-Academy/roocode-generator): A command-line tool that writes RooCode workflow files for any tech stack.
+- [angular-3d](https://github.com/Hive-Academy/angular-3d): Two Angular libraries: Three.js scenes as components, and scroll animations with GSAP.
+- [nestjs-ai-saas-starter](https://github.com/Hive-Academy/nestjs-ai-saas-starter): NestJS and LangGraph libraries for AI products: streaming, checkpoints, memory and several agents at once.
+- [hive-claw](https://github.com/Hive-Academy/hive-claw): Runs several agents on several machines from one shared task list, on top of OpenClaw and Ptah.
+- [ai-orchestration-workflow](https://github.com/Hive-Academy/ai-orchestration-workflow): A template that gives GitHub Copilot and Claude Code a team of agents who know your project.
+- [nx-video](https://github.com/Hive-Academy/nx-video): Nx plugin and Claude plugin marketplace for programmatic video: Playwright capture, narration, Remotion and HyperFrames rendering
+- [Imhotep-MCP](https://github.com/Hive-Academy/Imhotep-MCP)
+
+## Accounts
+
+- [YouTube](https://www.youtube.com/@abdokhalil-ai): @abdokhalil-ai
+- [GitHub](https://github.com/Abdallah-khalil): Abdallah-khalil
+- [X](https://x.com/AbdoK_Dev): @AbdoK_Dev
+- [LinkedIn](https://www.linkedin.com/in/abdallah-khalil-nada): abdallah-khalil-nada
+- [Instagram](https://www.instagram.com/ptahcode): @ptahcode
+- [TikTok](https://vm.tiktok.com/ZS9a7QuboHc5k-CXXRS/): Short clips
+
+## Questions people ask
+
+### Who is Abdallah Khalil?
+
+That’s me: an AI solutions architect and open-source developer from Giza, Egypt, with more than 12 years in software. I created Ptah, I’m opening the 2hwa community, and I film the work on YouTube, mostly in Arabic.
+
+### What is Ptah?
+
+Ptah is a free, open-source AI coding app that runs a team of AI agents on your code, on your own machine. It works with Claude, Codex, Copilot, OpenRouter and local models through Ollama, as a desktop app for Windows, macOS and Linux, a command-line tool and a VS Code extension.
+
+### Is Ptah really free?
+
+Yes. It is under the MIT licence, with no account and no licence key. If you use a paid model, you pay its provider, not me.
+
+### What is 2hwa?
+
+2hwa (قهوة, Arabic for coffee) is a free Arabic community I’m opening for people who want to learn to build with AI, beginners included. It has courses, live sessions and workshops, all free, with no time limit.
+
+### Where should I start?
+
+With the newest video on YouTube. Everything I work on lands there first, and subscribing is how you’ll hear when 2hwa opens.
+
+## أسئلة بتتسأل
+
+### مين عبدالله خليل؟
+
+أنا مهندس حلول ذكاء اصطناعي ومطوّر مفتوح المصدر من الجيزة في مصر، بقالي أكتر من 12 سنة في البرمجة. عملت بتاح (Ptah)، وبفتح مجتمع قهوة (2hwa)، وبصوّر الشغل على يوتيوب، ومعظمه بالعربي.
+
+### يعني إيه بتاح (Ptah)؟
+
+بتاح تطبيق مجاني ومفتوح المصدر للبرمجة بالذكاء الاصطناعي، بيشغّل فريق من الوكلاء على الكود بتاعك وعلى جهازك. بيشتغل مع Claude وCodex وCopilot وOpenRouter والموديلات المحلية عن طريق Ollama، كتطبيق على Windows وmacOS وLinux، وأداة سطر أوامر، وإضافة VS Code.
+
+### هو بتاح مجاني بجد؟
+
+أيوه. رخصته MIT، ومن غير حساب ولا مفتاح ترخيص. لو استخدمت موديل بفلوس، بتدفع لصاحب الموديل مش ليا.
+
+### يعني إيه قهوة (2hwa)؟
+
+قهوة مجتمع عربي مجاني بفتحه لأي حد عايز يتعلم يبني بالذكاء الاصطناعي، حتى لو لسه بيبدأ. فيه كورسات ولايفات وورش، كلها مجانية ومن غير مدة.
+
+### أبدأ منين؟
+
+من أحدث فيديو على يوتيوب. أي حاجة بشتغل عليها بتنزل هناك الأول، ولو اشتركت هتعرف أول ما قهوة تفتح.
