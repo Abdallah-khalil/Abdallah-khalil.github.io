@@ -1,0 +1,113 @@
+{
+  "commit": "afe44493cbca0310574e887c0e34464e0289b0d8",
+  "videos": [
+    {
+      "id": "oETZuwTkXAs",
+      "title": "الـ setup wizard… جرّبته على ملفاتي",
+      "published": "2026-12-22"
+    },
+    {
+      "id": "m-u0O68a5Eg",
+      "title": "طلبت من Qwen يعملّي داشبورد",
+      "published": "2026-12-22"
+    },
+    {
+      "id": "KJMfpJYjCPA",
+      "title": "سيبت إيدي… وكلّمت الـ agents | Ptah",
+      "published": "2026-12-21"
+    },
+    {
+      "id": "OQHteuLRpCg",
+      "title": "عايز متصفح جوه Ptah | Ptah",
+      "published": "2026-12-21"
+    },
+    {
+      "id": "fK8d7hRrIAQ",
+      "title": "درّبت المتدرّب المحلي… هل نفع؟ | Ptah",
+      "published": "2026-12-21"
+    },
+    {
+      "id": "ThWg2xgdzoM",
+      "title": "في الجزء التاني من تجربة Ptah، إدّيت موديل محلي شغلانة تصميم حقيقية وشوفنا إيه اللي حصل: استدعاءات أ",
+      "published": "2026-12-18"
+    }
+  ],
+  "github": {
+    "repos": [
+      {
+        "name": "Anubis-MCP",
+        "url": "https://github.com/Hive-Academy/Anubis-MCP",
+        "description": "",
+        "language": "TypeScript",
+        "stars": 125,
+        "updated": "2025-10"
+      },
+      {
+        "name": "PtahCode",
+        "url": "https://github.com/Hive-Academy/PtahCode",
+        "description": "Provider-agnostic AI orchestration for Electron Desktop, Cli and VS Code. Intelligent workspace analysis, Code Execution MCP server, and project-adaptive multi-agent workflows — all natively integrated into Electron Desktop, Cli and VS Code.",
+        "language": "TypeScript",
+        "stars": 37,
+        "updated": "2026-12"
+      },
+      {
+        "name": "roocode-generator",
+        "url": "https://github.com/Hive-Academy/roocode-generator",
+        "description": "",
+        "language": "TypeScript",
+        "stars": 13,
+        "updated": "2025-05"
+      },
+      {
+        "name": "angular-3d",
+        "url": "https://github.com/Hive-Academy/angular-3d",
+        "description": "",
+        "language": "TypeScript",
+        "stars": 5,
+        "updated": "2026-07"
+      },
+      {
+        "name": "nestjs-ai-saas-starter",
+        "url": "https://github.com/Hive-Academy/nestjs-ai-saas-starter",
+        "description": "",
+        "language": "TypeScript",
+        "stars": 5,
+        "updated": "2026-05"
+      },
+      {
+        "name": "hive-claw",
+        "url": "https://github.com/Hive-Academy/hive-claw",
+        "description": "",
+        "language": "TypeScript",
+        "stars": 4,
+        "updated": "2026-05"
+      },
+      {
+        "name": "ai-orchestration-workflow",
+        "url": "https://github.com/Hive-Academy/ai-orchestration-workflow",
+        "description": "",
+        "language": "",
+        "stars": 3,
+        "updated": "2025-12"
+      },
+      {
+        "name": "nx-video",
+        "url": "https://github.com/Hive-Academy/nx-video",
+        "description": "Nx plugin and Claude plugin marketplace for programmatic video: Playwright capture, narration, Remotion and HyperFrames rendering",
+        "language": "TypeScript",
+        "stars": 0,
+        "updated": "2026-11"
+      },
+      {
+        "name": "Imhotep-MCP",
+        "url": "https://github.com/Hive-Academy/Imhotep-MCP",
+        "description": "",
+        "language": "",
+        "stars": 0,
+        "updated": "2025-07"
+      }
+    ],
+    "count": 9,
+    "stars": 192
+  }
+}
